@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+Backend/node_modules/
+frontend/node_modules/
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# builds
+dist/
+build/
+.next/
+
+# logs
+npm-debug.log*
+yarn-error.log*
+
+# editor and OS
+.DS_Store
+.vscode/
